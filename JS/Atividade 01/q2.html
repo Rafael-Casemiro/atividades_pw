@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão</title>
+</head>
+<body>
+    <script>
+        function mes_string(mes) {
+            switch (mes) {
+                case 0:
+                    return "janeiro"
+                case 1:
+                    return "fevereito"
+                case 2:
+                    return "março"
+                case 3:
+                    return "abril"
+                case 4:
+                    return "maio"
+                case 5:
+                    return "junho"
+                case 6:
+                    return "julho"
+                case 7:
+                    return "agosto"
+                case 8:
+                    return "setembro"
+                case 9:
+                    return "outubro"
+                case 10:
+                    return "novembro"
+                case 11:
+                    return "Dezembro"
+                default:
+                    break;
+            }
+        }
+        
+
+        let data = new Date();
+        let mes = data.getMonth();
+
+        let mes_s = mes_string(mes);
+
+        document.write(`<h1>${data.getDay()} de ${mes_s} de ${data.getFullYear()}`);
+
+
+    </script>
+</body>
+</html>

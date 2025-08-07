@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: url(final_fantasy/fundo_final.jpg);
+}
+
+.top {
+    background-color: blanchedalmond;
+    text-align: end;
+}
+
+hr {
+    height: 1.2px;
+    background: white;
+}
+
+.linha {
+    height: 0.7px;
+    background: rgba(255, 255, 255, 0.555);
+}
+
+p {
+    color: blanchedalmond;
+}
+
+span {
+    margin-left: 50px;
+}
+
+.footer {
+    background-color: blanchedalmond;
+}
+
+.p_footer {
+    color: black;
+    font-style: italic;
+    font-size: 0.7em;
+}

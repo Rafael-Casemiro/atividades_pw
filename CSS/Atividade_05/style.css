@@ -1,0 +1,19 @@
+.estilo_quadrado {
+    list-style: square;
+}
+
+.estilo_circle {
+    list-style: circle;
+}
+
+.estilo_personalizado {
+    list-style: url(imagens/seta_azul.gif);
+}
+
+.lista_i {
+    list-style: lower-roman;
+}
+
+.lista_a {
+    list-style: lower-latin;
+}

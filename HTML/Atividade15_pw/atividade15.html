@@ -1,0 +1,90 @@
+<html>
+    <head>
+        <title>Atividade 15</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <font face="Arial">
+            <h1>Aula Avançada: Tabelas em HTML</h1>
+            <h2>1. Estrutura Completa de uma Tabela</h2>
+            <p><strong>Tabela de Vendas - Abril 2025</strong></p>
+            <table border="1" width="70%" bordercolor="black" cellspacing="0" cellpadding="6">
+                <tr align="left" bgcolor="lightgray">
+                    <th>
+                        Produto
+                    </th>
+                    <th>
+                        Categoria
+                    </th>
+                    <th>
+                        Preço
+                    </th>
+                    <th>
+                        Estoque
+                    </th>
+                </tr>
+                <tr>
+                    <td>Notebook Gamer</td>
+                    <td>Informática</td>
+                    <td>R$ 5.200</td>
+                    <td>15 unidades</td>
+                </tr>
+                <tr>
+                    <td>Smartphone X</td>
+                    <td>Telefonia</td>
+                    <td>R$ 3100</td>
+                    <td>30 unidades</td>
+                </tr>
+                <tr>
+                    <td colspan="3">Total de Produtos</td>
+                    <td>45 unidades</td>
+                </tr>
+            </table>
+            <h2>2. Mesclando Células com rowspan e colspan</h2>
+            <table border="1" cellspacing="0" cellpadding="6" width="70%">
+                <tr align="left">
+                    <th rowspan="2">Produto</th>
+                    <th colspan="2">Detalhes</th>
+                </tr>
+                <tr align="left">
+                    <th>Preço</th>
+                    <th>Estoque</th>
+                </tr>
+                <tr>
+                    <td>Impressora</td>
+                    <td>R$ 750</td>
+                    <td>22 unidades</td>
+                </tr>
+            </table>
+            <h2>4. Tabelas Aninhadas</h2>
+            <table border="1" cellspacing="0" cellpadding="6" width="70%">
+                <tr>
+                    <th>Departamento</th>
+                    <th>Equipe</th>
+                </tr>
+                <tr>
+                    <td rowspan="3">TI</td>
+                </tr>
+                <tr>
+                    <td rowspan="2">
+                        <table border="1" cellspacing="0" cellpadding="6" width="95%" >
+                            <tr>
+                                <th>Nome</th>
+                                <th>Cargo</th>
+                            </tr>
+                            <tr>
+                                <td>João</td>
+                                <td>Desenvolvedor</td>
+                            </tr>
+                            <tr>
+                                <td>Ana</td>
+                                <td>Analista</td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            
+            </table>
+        </font>       
+    </body>
+</html>

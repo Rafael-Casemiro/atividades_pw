@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="event.preventDefault();">
+        <label>Quantidade de Kwh consumidos:</label>
+        <input type="number" name="quantidade" id="quantidade">
+        <br><br>
+        <label>Valor Unitário</label>
+        <input type="number" name="valor_unitario" id="valor_unitario">
+        <br><br>
+        <input type="submit" value="Enviar" onclick="calculo_consumo(quantidade.value, valor_unitario.value)">
+        <div id="resultado">
+
+        </div>
+    </form>
+    <script>
+        function calculo_consumo(quantidade, valor_unitario) {
+            let quant = parseFloat(quantidade);
+            let val = parseFloat(valor_unitario);
+            let total = quant * valor_unitario;
+            let div_res = document.getElementBy('resultado');
+
+            if(quant < 1) {
+                div_res.innerHTML = `<p>Informe um valor válido</p>`;
+            }
+
+            if(quant > 100) {
+                total += (total * 0.25);
+            }
+            else if(quant > 100 && quant > 200) {
+                total += (total * 0.5);
+            }
+
+            div_res.innerHTML = `<p><strong>Total: ${total}</strong></p>`;
+        }
+    </script>
+</body>
+</html>

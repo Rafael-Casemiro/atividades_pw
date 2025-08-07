@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 4</title>
+</head>
+<body>
+    <script>
+        let operacao = parseInt(prompt("1- Soma\n2- Subtração\n3- Divisão\n4- Multiplicação"));
+        let num1 = parseFloat(prompt("Informe o primeiro número"));
+        let num2 = parseFloat(prompt("Informe o segundo número"));
+
+        switch (operacao) {
+            case 1:
+                document.write(`<p>${num1} + ${num2} = ${num1 + num2}</p>`);
+                break;
+            case 2:
+                document.write(`<p>${num1} - ${num2} = ${num1 - num2}</p>`);
+                break;
+            case 3:
+                document.write(`<p>${num1} / ${num2} = ${num1 / num2}</p>`);
+                break;
+            case 4:
+                document.write(`<p>${num1} * ${num2} = ${num1 * num2}</p>`);
+                break;
+            default:
+                break;
+        }
+    </script>
+</body>
+</html>

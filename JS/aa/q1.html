@@ -1,0 +1,58 @@
+<form onsubmit="event.preventDefault(); votos();">
+    <fieldset>
+        <legend>Enquete</legend>
+        <p>1. Qual a linguagem de Programação que você mais gosta?</p>
+        <input type="radio" name="linguagem" id="python" value="python"> Python <br>
+        <input type="radio" name="linguagem" id="php" value="php"> PHP <br>
+        <input type="radio" name="linguagem" id="java" value="java"> Java <br>
+        <input type="radio" name="linguagem" id="cpp" value="cpp"> C++ <br><br>
+        <input type="submit" value="Votar" style="display: block; margin: 0 auto;">
+    </fieldset>
+</form>
+
+<hr>
+
+<fieldset>
+    <legend>Resultado:</legend>
+    <ul>
+        <li>Python - <span id="res_python">0</span></li>
+        <li>PHP - <span id="res_php">0</span></li>
+        <li>Java - <span id="res_java">0</span></li>
+        <li>C++ - <span id="res_cpp">0</span></li>
+    </ul>
+</fieldset>
+
+<script>
+    let votos_python = 0;
+    let votos_php = 0;
+    let votos_java = 0;
+    let votos_cpp = 0;
+
+    function votos() {
+        const selecionado = document.querySelector('input[name="linguagem"]:checked');
+        if (!selecionado) {
+            alert("Por favor, selecione uma linguagem.");
+            return;
+        }
+
+        switch (selecionado.value) {
+            case "python":
+                votos_python++;
+                break;
+            case "php":
+                votos_php++;
+                break;
+            case "java":
+                votos_java++;
+                break;
+            case "cpp":
+                votos_cpp++;
+                break;
+        }
+
+        document.getElementById("res_python").textContent = votos_python;
+        document.getElementById("res_php").textContent = votos_php;
+        document.getElementById("res_java").textContent = votos_java;
+        document.getElementById("res_cpp").textContent = votos_cpp;
+    }
+</script>

@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h3 {
+    color: #007e7e;
+}
+
+hr {
+    background: #007e7e;
+    height: 1px;
+}
+
+h4 {
+    color: #007e7e;
+}
+
+.cinza {
+    color: gray;
+}
+
+.verde {
+    color: green;
+}
+
+.azul {
+    color: blue;
+}
+
+.roxo {
+    color: purple;
+}
+
+.marrom {
+    color: maroon;
+}
+
+.footer {
+    text-align: center;
+}

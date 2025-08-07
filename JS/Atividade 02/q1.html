@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 01</title>
+</head>
+<body>
+    <h1>Descubra a estação do ano</h1>
+    <script>
+        let mes = prompt("Digite o mês em extenso (ex: Setembro)");
+        let mes_convertido = mes.toLowerCase();
+        if(mes_convertido === 'janeiro' || mes_convertido === 'fevereiro' || mes_convertido === 'março') {
+            document.write(`<p>No mês de ${mes_convertido}, estamos na estação <strong>VERÃO</strong></p>`);
+        }
+        else if(mes_convertido === 'abril' || mes_convertido === 'maio' || mes_convertido === 'junho') {
+            document.write(`<p>No mês de ${mes_convertido}, estamos na estação <strong>OUTONO</strong></p>`);
+        }
+        else if(mes_convertido === 'julho' || mes_convertido === 'agosto' || mes_convertido === 'setembro') {
+            document.write(`<p>No mês de ${mes_convertido}, estamos na estação <strong>INVERNO</strong></p>`);
+        }
+        else if(mes_convertido === 'outubro' || mes_convertido === 'novembro' || mes_convertido === 'dezembro') {
+            document.write(`<p>No mês de ${mes_convertido}, estamos na estação <strong>PRIMAVERA</strong></p>`);
+        }
+        else {
+            document.write(`<p>Informe um mês válido!</p>`);
+        }
+    </script>
+</body>
+</html>
